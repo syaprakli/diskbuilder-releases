@@ -1,9 +1,10 @@
 // DiskBuilder site: language switch, latest download link, buy button.
 
 // ── The one place to change when the payment page exists ─────────────────────
-// Paste the LemonSqueezy checkout link here (Store > Products > DiskBuilder Pro
-// > Share). While empty, "Buy" buttons show "coming soon" and stay disabled.
-const BUY_URL = ''
+// Paste the sales contact link here, e.g. https://wa.me/90XXXXXXXXXX?text=DiskBuilder%20Pro
+// (the app's own "Buy Pro" button uses the link set in the license panel).
+// While empty, "Buy" buttons show "coming soon" and stay disabled.
+const BUY_URL = 'https://wa.me/905550389399?text=' + encodeURIComponent('Merhaba, DiskBuilder Pro satın almak istiyorum.')
 // ─────────────────────────────────────────────────────────────────────────────
 
 const RELEASES = 'https://github.com/syaprakli/diskbuilder-releases/releases/latest'
