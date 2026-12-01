@@ -122,6 +122,8 @@ ul.checks li::before { content: ''; position: absolute; left: 4px; top: 8px; wid
 .plan.pro .name { color: var(--primary); }
 .plan .price { font-size: 40px; font-weight: 800; margin: 6px 0 2px; }
 .plan .price small { font-size: 15px; font-weight: 500; color: var(--muted); }
+.plan .price.price-ask { font-size: 26px; line-height: 1.25; }
+.plan .price.price-ask small { display: block; margin-top: 4px; }
 .plan ul.checks { margin: 18px 0 24px; }
 .plan .btn { width: 100%; }
 
